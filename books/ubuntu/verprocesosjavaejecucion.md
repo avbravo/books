@@ -25,3 +25,4 @@ Si necesitas identificar qué proceso escucha en un puerto o consume más recurs
 | `jps -lvm` | Añade argumentos de la JVM (`-Xmx`, `-XX:...`, propiedades del sistema). |
 | `ps -eo pid,user,%cpu,%mem,cmd --sort=-%mem | grep '[j]ava'` | Ordena procesos Java por consumo de memoria. |
 | `pgrep -a java` | Lista de forma compacta el PID y la línea de comando de cada instancia `java`. |
+
