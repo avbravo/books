@@ -1,10 +1,8 @@
 # bellsoft/liberica-openjdk-alpine
 
-
 [https://hub.docker.com/r/bellsoft/liberica-openjdk-alpine](https://hub.docker.com/r/bellsoft/liberica-openjdk-alpine)
 
 [https://hub.docker.com/r/bellsoft/liberica-openjdk-alpine/tags](https://hub.docker.com/r/bellsoft/liberica-openjdk-alpine/tags1111)
-
 
 Para usar Java 27 con las imágenes de Docker oficiales de BellSoft Liberica OpenJDK, la etiqueta exacta dependerá del tipo de arquitectura y sistema base que prefieras. Dado que Java 27 es la versión de lanzamiento más reciente en este momento, BellSoft ha actualizado sus repositorios con los tags específicos para esta versión. [1, 2, 3] 
 La recomendación directa para tu Dockerfile se divide según tu entorno objetivo:
@@ -51,3 +49,4 @@ Puedes consultar el listado completo de imágenes distribuidas y sus actualizaci
 [6] [https://hub.docker.com](https://hub.docker.com/r/bellsoft/liberica-openjdk-debian)
 [7] [https://dev.to](https://dev.to/rawas_aditya/java-27-explained-new-features-jvm-changes-and-what-it-means-for-backend-developers-37g8)
 [8] [https://bell-sw.com](https://bell-sw.com/blog/bellsoft-s-docker-hub-images-overview/)
+
