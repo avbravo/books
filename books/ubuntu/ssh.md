@@ -26,12 +26,15 @@ Usa el comando scp indicando primero la ruta del archivo local y luego el destin
 scp /home/avbravo/archivo.txt desarrollador@192.168.60.246:/home/desarrollador/
 
 
+scp /home/avbravo/Descargas/JettraStoreExplorer-1.0.0-SNAPSHOT.jar avbravo@10.192.60.2:/home/avbravo/pagina
+
+
 Si quieres copiar una carpeta completa, agrega la bandera -r (recursivo):
 
 
 scp -r /home/avbravo/Descargas/jettra1 desarrollador@192.168.60.246:/home/desarrollador/jettra1
 
-scp -r ~/jettra-node-05 desarrollador@192.168.60.246:/home/desarrollador/jettra-node-05
+scp -r ~/jettra-node-02 desarrollador@192.168.60.246:/home/desarrollador/jettra-node-02
 
 
 scp -r ~/jettra-node-06 avbravo@192.168.60.198:/home/avbravo/jettra-node-06
