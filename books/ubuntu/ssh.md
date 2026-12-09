@@ -24,6 +24,7 @@ Copiar archivos del equipo local al servidor remoto
 Usa el comando scp indicando primero la ruta del archivo local y luego el destino con el formato usuario@ip:ruta_remota.
 
 scp /home/avbravo/archivo.txt desarrollador@192.168.60.246:/home/desarrollador/
+scp /home/avbravo/Descargas/docker-compose.yml desarrollador@192.168.60.246:/home/desarrollador/node-docker
 
 
 scp /home/avbravo/Descargas/JettraStoreExplorer-1.0.0-SNAPSHOT.jar avbravo@10.192.60.2:/home/avbravo/pagina
