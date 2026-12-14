@@ -1,4 +1,7 @@
 # RF-25
+
+LAS COTIZACION DE FATLAB/PRODUCCION Y LSEMA son diferentes
+
 COTIZACIONES , ORDENES DE TRABAJO
 
 Las cotizaciones se manejan de manera diferente por cada departamento
